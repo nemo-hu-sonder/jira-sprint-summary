@@ -1,0 +1,6 @@
+config.json
+.cache_board.json
+*.md
+!README.md
+__pycache__/
+*.pyc
